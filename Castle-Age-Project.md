@@ -3,7 +3,7 @@
 We build a Real-Time Strategy Game, focused on field battles and sieges, but with a connected, versatile base-building aspect and nature simulation. Those aspects support each other. There will also be other, secondary means of winning the game by culture and religion, to allow a balanced and unpredictable gameplay.
 
 **The historic setting is 1170-1250. (High Medieval Times)** 
-Reasons:
+why?
 - our RTS scale is a few square kilometers and hundreds of units
 - the most feudal conflicts had been lesser nobility rivaling for their neighboring lands
 - we want to exclude over-regional conflicts as we do not want to "politicize" our game. 
