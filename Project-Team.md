@@ -1,6 +1,6 @@
 Project Team:
 
-* Hannes (game design)
+* Hannes (Game Design)
 * Jonathan (3d Artist)
 * Sam (3d Artist)
 * Dominik (3d Artist)
